@@ -1,0 +1,23 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f58,3567,Cyclist,letuananhcntt05-star,ptt07042005,2,E6,chinh,co,T,"R-AIDZ99-02/04: hop ma tren than cay dai phan cach cam09 (gap=+0.37 m, khong co xe hai banh)"
+1,L1,s01f58,3570,Cyclist,letuananhcntt05-star,ptt07042005,2,E6,chinh,co,PL,"R-AIDZ99-02/04: hop ma tren than cay phai cam09 (gap=+0.39 m, khong co nguoi/xe)"
+1,L1,s01f58,3565,Car,letuananhcntt05-star,ptt07042005,2,E3,chinh,co,T,"R-AIDZ99-06: chieu dai l=3.48 m < 3.8 m do co hop khi bi che, noi ve 4.10 x 1.75 m"
+1,L1,s01f58,3569,Pedestrian,letuananhcntt05-star,ptt07042005,2,E8,nhe,co,T,R-AIDZ99-01: xe dap vang va cay che >20% than duoi tren cam07 nhung occluded=0
+1,L1,s02f32,3571,Car,letuananhcntt05-star,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day hop lo lung cao hon mat duong 0.30 m (g=-2.05 m, bottom=-1.75 m), ha z ve -1.16 m"
+1,L1,s02f32,3587,Cyclist,letuananhcntt05-star,ptt07042005,2,E1,chinh,co,PL,"R-AIDZ99-03: xe ga trang di thang -y (~272 deg tren cam03), yaw cu 312.0 deg lech 40 deg"
+1,L1,s02f32,3577,Car,letuananhcntt05-star,ptt07042005,2,E3,chinh,co,PL,"R-AIDZ99-06: kich thuoc 3.64 x 1.60 m nho hon nguong Car (3.8 x 1.7 m), noi ve 4.10 x 1.75 m"
+1,L1,s02f32,3578,Car,letuananhcntt05-star,ptt07042005,2,E3,chinh,co,T,"R-AIDZ99-06: kich thuoc 3.67 x 1.66 m nho hon nguong Car (3.8 x 1.7 m), noi ve 4.10 x 1.75 m"
+1,L1,s03f46,3600,Car,letuananhcntt05-star,ptt07042005,2,E6,chinh,co,PL,"R-AIDZ99-02: hop ma tren bui cay xanh dai phan cach cam09 (d=19.5 m), khong co xe that"
+1,L1,s03f46,,Cyclist,letuananhcntt05-star,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: thieu xe ga trang + nguoi doi mu trang o lan phai d=7.1 m (<=30 m) tren cam07/cam08, them hop #3701"
+1,L1,s03f46,3594,Car,letuananhcntt05-star,ptt07042005,2,E3,chinh,co,PL,"R-AIDZ99-06: kich thuoc 3.39 x 1.53 m nho hon nguong Car (3.8 x 1.7 m), noi ve 4.15 x 1.76 m"
+1,L1,s03f46,3602,Car,letuananhcntt05-star,ptt07042005,2,E3,chinh,co,T,"R-AIDZ99-06: kich thuoc 3.63 x 1.46 m nho hon nguong Car (3.8 x 1.7 m), noi ve 4.10 x 1.74 m"
+1,L1,s03f46,3603,Car,letuananhcntt05-star,ptt07042005,2,E3,chinh,co,PL,"R-AIDZ99-06: kich thuoc 3.29 x 1.50 m nho hon nguong Car (3.8 x 1.7 m), noi ve 4.10 x 1.74 m"
+1,L1,s04f16,3623,Car,letuananhcntt05-star,ptt07042005,2,E6,chinh,co,PL,"R-AIDZ99-02/04: hop ma tren hang cay/tuong sau rao vang cam05/cam09 (z=+0.52 m, gap=+0.47 m)"
+1,L1,s04f32,,Cyclist,letuananhcntt05-star,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: thieu xe ga trang + nguoi di sat lan phai d=6.0 m (<=30 m) tren cam07/cam08, them hop #3702"
+1,L1,s04f32,,Car,letuananhcntt05-star,ptt07042005,2,E5,chinh,co,T,"R-AIDZ99-02: thieu xe con phia sau #3628 tren cam09 tai d=48.6 m (60 diem LiDAR trong 50 m), them hop #3703"
+1,L1,s05f28,3640,Car,letuananhcntt05-star,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day hop lo lung cao hon mat duong 0.30 m (g=-1.91 m, bottom=-1.61 m), ha z ve -1.12 m"
+1,L1,s05f28,3641,Cyclist,letuananhcntt05-star,ptt07042005,2,E1,nang,co,PL,"R-AIDZ99-03: xe ga xanh qua vach di bo huong ve phia ego (~250 deg tren cam09), yaw cu 77.3 deg nguoc dau 173 deg"
+1,L1,s05f28,3651,Cyclist,letuananhcntt05-star,ptt07042005,2,E6,chinh,co,PL,R-AIDZ99-02: hop ma tren cot den va coc tieu do trang ben trai cam09 (d=32.9 m)
+1,L1,s05f28,3656,Car,letuananhcntt05-star,ptt07042005,2,E6,chinh,co,PL,R-AIDZ99-02: hop ma tren bui cay la do dai phan cach cam01/cam03/cam06 (d=16.1 m)
+1,L1,s05f28,3642,Car,letuananhcntt05-star,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: tu dien xam che >40% than xe den tren cam05/cam06 nhung occluded=0
+1,L1,s05f28,3645,Car,letuananhcntt05-star,ptt07042005,2,E3,chinh,co,T,"R-AIDZ99-05/06: chieu cao h=2.17 m vuot nguong Car 2.10 m (dinh diem that zmax=0.18 m), siet h=2.04 m"

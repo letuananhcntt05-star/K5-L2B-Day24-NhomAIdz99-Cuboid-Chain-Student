@@ -35,5 +35,5 @@
 | Phần việc | Máy tác giả | Task ID |
 | --- | --- | --- |
 | L1 | letuananhcntt05-star | 22 (`D14-DAY24-NHOMAIDZ99-L1-A`), pre-label 108 cuboid |
-| L2 | ptt07042005 | |
+| L2 | ptt07042005 | 24 (`D14-DAY24-NHOMAIDZ99-L2-A`), pre-label 99 cuboid |
 | L3 | nmduc2504 | |

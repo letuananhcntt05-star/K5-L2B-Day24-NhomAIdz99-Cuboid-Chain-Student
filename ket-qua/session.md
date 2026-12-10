@@ -1,0 +1,39 @@
+# Session · Day 24
+
+- Mã nhóm: NhomAIdz99
+- Lớp: K5-L2B
+- SEED: không dùng
+- Nguồn danh sách frame: 18 frame chọn từ mã số sinh viên của 3 thành viên, 6 frame mỗi người, cố định theo SHA-256 của mã (1 frame mỗi sequence 01–05 và 1 frame thêm, bỏ frame thưa điểm, không trùng giữa các thành viên).
+- SHA256 danh sách frame (`local/frames.txt`): `c70e56bed87bcbc6f0644870c9f27823de7df35a0f3355c91f9b63fdf3fe39b4`
+
+## Thành viên và vai phụ trách
+
+| STT | Thành viên | Vai phụ trách |
+| ---: | --- | --- |
+| 1 | letuananhcntt05-star | Guideline owner, điều phối, trình bày |
+| 2 | ptt07042005 | Audit lead, QA lead |
+| 3 | nmduc2504 | Script lead, báo cáo Gold |
+
+## Lịch vòng 1 (`schedule.csv`)
+
+| Phần việc | Frame | T | K1 | K2 |
+| --- | --- | --- | --- | --- |
+| L1 | s01f58 s02f32 s03f46 s04f16 s04f32 s05f28 | letuananhcntt05-star | ptt07042005 | nmduc2504 |
+| L2 | s01f23 s02f18 s03f09 s04f21 s04f45 s05f18 | ptt07042005 | nmduc2504 | letuananhcntt05-star |
+| L3 | s01f11 s01f54 s02f15 s03f05 s04f02 s05f42 | nmduc2504 | letuananhcntt05-star | ptt07042005 |
+
+## Lịch vòng 2 (`schedule_r2.csv`) · giữ tác giả và frame, đổi K1/K2
+
+| Phần việc | T | K1 | K2 |
+| --- | --- | --- | --- |
+| L1 | letuananhcntt05-star | nmduc2504 | ptt07042005 |
+| L2 | ptt07042005 | letuananhcntt05-star | nmduc2504 |
+| L3 | nmduc2504 | ptt07042005 | letuananhcntt05-star |
+
+## Task CVAT
+
+| Phần việc | Máy tác giả | Task ID |
+| --- | --- | --- |
+| L1 | letuananhcntt05-star | |
+| L2 | ptt07042005 | |
+| L3 | nmduc2504 | |

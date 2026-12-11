@@ -57,6 +57,7 @@ Vòng 1 của `letuananhcntt05-star` tính theo nhật ký K1 (E3 4, E5 3, E6 1,
 | r2_L2_K1 | 28862, 28866 | R_NGUOC_DAU | Hướng khớp xe cùng làn (lệch ngang ≤ 1,5 m); luật gộp hai làn ngược chiều cạnh nhau |
 | r2_L2_K1 | 28878 | R_LOP | Xe tải nhỏ có thùng hàng tách cabin (cam03), là Truck theo R-AIDZ99-05 |
 | r2_L2_K1 | 28891, 28914 | R_DAY | Xe sau bụi cây, mặt đường đo nhầm lên ngọn cây |
+| r2_L2_K2 | 28862, 28866, 28878, 28891, 28914 | R_NGUOC_DAU, R_LOP, R_DAY | `nmduc2504` đối chiếu lại 7 ảnh camera & BEV của 102 cuboid trong `r2_L2_K1`: cả 5 cờ đều là cờ giả (`28862/28866` đi cùng chiều `-y` làn ego, `28878` tải thùng tách cabin trên cam03, `28891` bị xe Mazda che tia tầng thấp, `28914` sau bụi cây) |
 | r2_L3_K2 | 28680, 28681, 28684 | R_DAY | Xe sau bụi cây giữa đường (cam06) |
 | r2_L3_K2 | 28702 | R_DAY | Người đi xe máy sau bụi cây, cách 32,9 m (ngoài 30 m) |
 | r2_L3_K2 | 28705, 28710, 28712 | R_NGUOC_DAU | Hướng khớp xe cùng làn; 28710 thấy đèn pha trên cam03, đi +y như 28708, 28711 |

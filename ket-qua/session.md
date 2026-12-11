@@ -49,3 +49,16 @@
 | nmduc2504 | Lỗi tác giả L3 / 10 hộp | 24 / 86 hộp = 2,79 | ≤ 1,00 (đề xuất Audit lead) |
 
 Vòng 1 của `letuananhcntt05-star` tính theo nhật ký K1 (E3 4, E5 3, E6 1, E8 1); của `ptt07042005` tính theo nhật ký K2 của L2 (E4 2, E5 12); của `nmduc2504` tính đủ K1 + K2 của L3 (E1 1, E2 5, E3 2, E4 3, E5 10, E8 3). Nếu `nmduc2504` bổ sung dòng nhật ký L1 K2 hoặc L2 K1 thì cập nhật lại số vòng 1 trước khi chốt vòng 2.
+
+## Cổng QC vòng 2 · cờ `checks.py` còn lại sau lượt của letuananhcntt05-star
+
+| Snapshot | Hộp | Luật | Lý do giữ nguyên |
+| --- | --- | --- | --- |
+| r2_L2_K1 | 28862, 28866 | R_NGUOC_DAU | Hướng khớp xe cùng làn (lệch ngang ≤ 1,5 m); luật gộp hai làn ngược chiều cạnh nhau |
+| r2_L2_K1 | 28878 | R_LOP | Xe tải nhỏ có thùng hàng tách cabin (cam03), là Truck theo R-AIDZ99-05 |
+| r2_L2_K1 | 28891, 28914 | R_DAY | Xe sau bụi cây, mặt đường đo nhầm lên ngọn cây |
+| r2_L3_K2 | 28680, 28681, 28684 | R_DAY | Xe sau bụi cây giữa đường (cam06) |
+| r2_L3_K2 | 28702 | R_DAY | Người đi xe máy sau bụi cây, cách 32,9 m (ngoài 30 m) |
+| r2_L3_K2 | 28705, 28710, 28712 | R_NGUOC_DAU | Hướng khớp xe cùng làn; 28710 thấy đèn pha trên cam03, đi +y như 28708, 28711 |
+| r2_L3_K2 | 28725, 29306 | R_LOP | Xe tải nhỏ có thùng tách cabin (cam03, cam08), là Truck theo R-AIDZ99-05 |
+| r2_L3_K2 | 28737, 28741 | R_DAY | Xe ở dốc vào cây xăng, mặt đường quanh hộp thấp hơn chỗ bánh xe |

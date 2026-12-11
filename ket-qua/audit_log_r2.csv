@@ -1,75 +1,75 @@
-round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
-2,L3,s01f11,28678,Car,nmduc2504,ptt07042005,2,E1,nang,co,PL,"R-AIDZ99-03: nguoc dau 180 do: cam01/cam06 sedan xanh dam cung chieu ego (-y), hop yaw=89.9 (+y); lat sang 269.9 do"
-2,L3,s01f11,28679,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 26% the tich bi hop gan hon che theo tia lidar
-2,L3,s01f11,28680,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 20% the tich bi hop gan hon che theo tia lidar (cam09 sau bui cay)
-2,L3,s01f11,28681,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,"R-AIDZ99-01: cam05/cam06 xe sau bui cay dai phan cach, che >=40% than duoi (zmin=-1.16 vs mat duong -1.77); occluded 0->1"
-2,L3,s01f11,28682,Car,nmduc2504,ptt07042005,2,E3,chinh,co,PL,"R-AIDZ99-06: chieu dai l=3.17 m < 3.23 m (R_SIZE), cam09 cat cut duoi xe sau bui cay; keo duoi ve -y thanh l=4.00 m"
-2,L3,s01f11,28682,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,"R-AIDZ99-01: cam05/cam09 xe sau bui cay dai phan cach, che >=40% than duoi; occluded 0->1"
-2,L3,s01f11,28684,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 35% the tich bi hop gan hon che theo tia lidar
-2,L3,s01f11,28685,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 74% the tich bi hop gan hon che theo tia lidar
-2,L3,s01f11,28686,Car,nmduc2504,ptt07042005,2,E8,nhe,co,T,"R-AIDZ99-01: T sua hop nhung giu occluded=0; cam05/cam09 sau bui cay (24 diem, zmin=-1.26 vs mat duong -1.75); occluded 0->1"
-2,L3,s01f54,28691,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 21% the tich bi hop gan hon che theo tia lidar
-2,L3,s01f54,28692,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 40% the tich bi hop gan hon che theo tia lidar
-2,L3,s01f54,28693,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 68% the tich bi hop gan hon che theo tia lidar
-2,L3,s01f54,28696,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 93% the tich bi hop gan hon che theo tia lidar
-2,L3,s01f54,28697,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 56% the tich bi hop gan hon che theo tia lidar
-2,L3,s01f54,28698,Car,nmduc2504,ptt07042005,2,E1,nang,co,PL,"R-AIDZ99-03: nguoc dau 180 do: cam03 moi xe lan x=0..9 phia truoc di -y, hop dang yaw=89.0 (+y); lat sang 269.0 do"
-2,L3,s01f54,28698,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 94% the tich bi hop gan hon che theo tia lidar
-2,L3,s01f54,28699,Car,nmduc2504,ptt07042005,2,E3,chinh,co,T,"R-AIDZ99-04/R-AIDZ99-06: cam03 van trang 4.8x1.9x2.24 m, T ve 3.9x1.7x1.62 lo lung day -1.06; dat 4.8x1.9x2.24, day -1.68"
-2,L3,s01f54,28699,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 45% the tich bi hop gan hon che theo tia lidar
-2,L3,s01f54,28700,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day lo lung -1.22 m (cao hon mat duong -1.75 la 0.53 m), dinh +0.24 cao hon zmax=-0.36 la 0.60 m (cam03); dat day -1.75, dinh -0.30"
-2,L3,s01f54,28700,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 50% the tich bi hop gan hon che theo tia lidar
-2,L3,s01f54,28701,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 84% the tich bi hop gan hon che theo tia lidar
-2,L3,s01f54,28702,Pedestrian,nmduc2504,ptt07042005,2,E4,nang,co,T,"R-AIDZ99-01/R-AIDZ99-05: cam03 nguoi di xe may bi bui cay che nua duoi, T gan Pedestrian cao 1.0 m; doi thanh Cyclist 1.8x0.7x1.7, yaw=270 (-y), day -1.70"
-2,L3,s01f54,28702,Pedestrian,nmduc2504,ptt07042005,2,E8,nhe,co,T,R-AIDZ99-01: cam03 bui cay che nua duoi (zmin=-1.22 vs via he -1.70); occluded 0->1
-2,L3,s01f54,28703,Pedestrian,nmduc2504,ptt07042005,2,E3,chinh,co,T,"R-AIDZ99-01: nguoi sau bui cay, T thu cao con 1.0 m (day -0.60); ve du 1.68 m, day -1.70, dinh -0.02"
-2,L3,s01f54,28703,Pedestrian,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 46% the tich bi hop gan hon che theo tia lidar
-2,L3,s01f54,,Cyclist,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: them hop 29301 (khoi phuc PL 28595): cam07 nguoi dap xe dap xanh tren via he, 304 diem, cach 10.9 m (<=30 m)"
-2,L3,s01f54,,Pedestrian,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: them hop 29302: cam07 nguoi dung canh xe dap vang ben trai 29301, 55 diem, cach 14.0 m (<=30 m)"
-2,L3,s02f15,28706,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 79% the tich bi hop gan hon che theo tia lidar
-2,L3,s02f15,28707,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.44 m (day -1.55 vs mat duong -1.99, cam05/cam09); dat day -1.86, dinh -0.28"
-2,L3,s02f15,28709,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 28.1% the tich bi hop gan hon che theo tia lidar (cam09)
-2,L3,s02f15,28711,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.33 m (day -1.61 vs mat duong -1.94, cam05/cam06 cat giua banh xe Mercedes den); dat day -1.91, dinh -0.28"
-2,L3,s02f15,28714,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.38 m (day -1.50 vs mat duong -1.88, SUV cao); dat day -1.82, dinh 0.19"
-2,L3,s02f15,28714,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 84% the tich bi hop gan hon che theo tia lidar
-2,L3,s02f15,28715,Car,nmduc2504,ptt07042005,2,E1,nang,co,PL,"R-AIDZ99-03: nguoc dau 180 do: lan ego x=-0.5 di -y (28705/28712), hop dang yaw=91.6 (+y); lat sang 271.6 do"
-2,L3,s02f15,28715,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 89% the tich bi hop gan hon che theo tia lidar
-2,L3,s02f15,,Car,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: khoi phuc hop PL 28609 thanh 29303: 133 diem, cach 19.4 m (<=30 m), cam06 bi 28711 che nen khong duoc xoa"
-2,L3,s02f15,,Pedestrian,nmduc2504,ptt07042005,2,E5,chinh,co,T,"R-AIDZ99-02: them hop 29304: cam03 nguoi ao den di bo tren via he phai, 26 diem, cach 37.0 m"
-2,L3,s02f15,,Cyclist,nmduc2504,ptt07042005,2,E5,chinh,co,T,"R-AIDZ99-02: them hop 29305: cam03 nguoi ngoi xe tay ga trang tren via he phai sau 29304, 37 diem, cach 43.9 m"
-2,L3,s03f05,28718,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.36 m (day -1.61 vs mat duong -1.97, cam03 van do-trang); dat day -1.98, dinh -0.02"
-2,L3,s03f05,28718,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 22% the tich bi hop gan hon che theo tia lidar
-2,L3,s03f05,28723,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day chim -0.33 m (day -2.01 vs mat duong -1.68, dinh -0.56 vs zmax=-0.81, cam03); dat day -1.86, dinh -0.46"
-2,L3,s03f05,28723,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 88% the tich bi hop gan hon che theo tia lidar
-2,L3,s03f05,28724,Car,nmduc2504,ptt07042005,2,E2,chinh,co,T,"R-AIDZ99-04: day ho +0.42 m (day -1.23 vs mat duong -1.65, cam09 van cao 2.16 m); dat day -1.64, dinh 0.52"
-2,L3,s03f05,28724,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 30% the tich bi hop gan hon che theo tia lidar
-2,L3,s03f05,28725,Car,nmduc2504,ptt07042005,2,E4,chinh,co,T,R-AIDZ99-05: cam03 xe tai nho co thung hang tach cabin -> Truck
-2,L3,s03f05,28725,Car,nmduc2504,ptt07042005,2,E2,chinh,co,T,"R-AIDZ99-04: day ho +0.27 m so voi mat duong -1.97 (cum diem xuong -2.06); dat day -2.08, dinh -0.15 (h=1.93 m)"
-2,L3,s03f05,28725,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 49% the tich bi hop gan hon che theo tia lidar
-2,L3,s03f05,28726,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.31 m (day -1.55 vs mat duong -1.86, cam03 van do-trang); dat day -1.88, dinh 0.14"
-2,L3,s03f05,28726,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 44% the tich bi hop gan hon che theo tia lidar
-2,L3,s03f05,28727,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 99% the tich bi hop gan hon che theo tia lidar
-2,L3,s03f05,28728,Cyclist,nmduc2504,ptt07042005,2,E1,chinh,co,T,"R-AIDZ99-03: cam07/cam08 xe may di theo truc -y (270 do), hop T dat 0.51x0.97 yaw=0 (lech 90 do); dat 1.80x0.80, yaw=270 do"
-2,L3,s03f05,28728,Cyclist,nmduc2504,ptt07042005,2,E2,chinh,co,T,"R-AIDZ99-04: day ho +0.52 m (day -1.08 vs mat duong -1.60 / via he -1.43, cam07); dat day -1.45, dinh 0.08"
-2,L3,s03f05,28728,Cyclist,nmduc2504,ptt07042005,2,E3,chinh,co,T,R-AIDZ99-06: kich thuoc 0.51x0.97x1.20 ngoai khoang Cyclist (R_SIZE); dat 1.80x0.80x1.53 m
-2,L3,s03f05,28728,Cyclist,nmduc2504,ptt07042005,2,E8,nhe,co,T,R-AIDZ99-01: cam07/cam08 bui cay via he che ~30% phan banh xe; occluded 0->1
-2,L3,s04f02,28733,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.40 m (day -1.35 vs mat duong -1.75, cam07 MPV cao); dat day -1.73, dinh 0.19"
-2,L3,s04f02,28734,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 34% the tich bi hop gan hon che theo tia lidar
-2,L3,s04f02,28738,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.38 m (day -1.38 vs mat duong -1.76, cam03); dat day -1.75, dinh 0.08"
-2,L3,s04f02,28740,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: cam08/cam09 xe bi nguoi di bo 29307/29308 va bui cay che >=20%; occluded 0->1
-2,L3,s04f02,28744,Pedestrian,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 65% the tich bi hop gan hon che theo tia lidar
-2,L3,s04f02,,Truck,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02/R-AIDZ99-05: them hop 29306: cam07/cam08 xe tai nho thung kin trang do tai tram xang giua 28737 va 28741, 265 diem, cach 28.8 m (<=30 m)"
-2,L3,s04f02,,Pedestrian,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: them hop 29307: cam08/cam09 cong nhan doi mu do (ben trai) di bo gan loi ra tram xang, 73 diem, cach 22.2 m (<=30 m)"
-2,L3,s04f02,,Pedestrian,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: them hop 29308: cam08/cam09 cong nhan doi mu do (ben phai) di bo gan loi ra tram xang, 57 diem, cach 23.6 m (<=30 m)"
-2,L3,s05f42,28753,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.67 m (day -2.57 vs mat duong -3.24, cam05 van xam cao); dat day -3.18, dinh -1.08"
-2,L3,s05f42,28754,Car,nmduc2504,ptt07042005,2,E1,nang,co,PL,"R-AIDZ99-03: nguoc dau 180 do: duong ngang xa hai xe kep 28751/28753 huong -x (~187 do), hop dang yaw=6.4; lat sang 186.4 do"
-2,L3,s05f42,28755,Car,nmduc2504,ptt07042005,2,E1,nang,co,PL,"R-AIDZ99-03: nguoc dau 180 do: cam07/s05f44 thay dau xe minivan do huong +x ve giao lo (cung chieu 28756 yaw=11.3), hop yaw=191.5; lat sang 11.5 do"
-2,L3,s05f42,28755,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.36 m (day -0.56 vs mat duong -0.91, cam07); dat day -0.88, dinh 1.11"
-2,L3,s05f42,28756,Truck,nmduc2504,ptt07042005,2,E2,chinh,co,T,"R-AIDZ99-04: hop chim -0.69 m duoi mat duong -0.95 va dinh thap hon diem zmax=1.63; dat day -0.87, dinh 1.65"
-2,L3,s05f42,28757,Car,nmduc2504,ptt07042005,2,E4,chinh,co,T,"R-AIDZ99-05: cam09 xe buyt sau taxi 28747, T ve Car 4.1x1.8x2.0; doi thanh Bus 11.3x2.5x3.1, day -1.69"
-2,L3,s05f42,28757,Car,nmduc2504,ptt07042005,2,E2,chinh,co,T,"R-AIDZ99-04: day ho +0.49 m (day -1.21 vs mat duong -1.70); dat day -1.69, dinh 1.41"
-2,L3,s05f42,28757,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 28% the tich bi hop gan hon che theo tia lidar
-2,L3,s05f42,28759,Car,nmduc2504,ptt07042005,2,E2,chinh,co,T,"R-AIDZ99-04: day ho +0.66 m (day -1.13 vs mat duong -1.79, cam03 van cho hang xanh cao 2.34 m -> Car); dat day -1.72, dinh 0.62"
-2,L3,s05f42,,Cyclist,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: them hop 29309: cam07 nguoi ao den ngoi xe may dien sau rao chan trang, 247 diem, cach 12.9 m (<=30 m)"
-2,L3,s05f42,,Cyclist,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: them hop 29310: cam07/cam08 nguoi ao xanh/hong di xe may qua vach ke duong, 233 diem, cach 20.7 m (<=30 m)"
-2,L3,s05f42,,Pedestrian,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: them hop 29311: cam07/cam08 nguoi ao be di bo qua vach ke duong, 55 diem, cach 22.4 m (<=30 m)"
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L3,s01f11,28678,Car,nmduc2504,ptt07042005,2,E1,nang,co,PL,"R-AIDZ99-03: nguoc dau 180 do: cam01/cam06 sedan xanh dam cung chieu ego (-y), hop yaw=89.9 (+y); lat sang 269.9 do",khong
+2,L3,s01f11,28679,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 26% the tich bi hop gan hon che theo tia lidar,khong
+2,L3,s01f11,28680,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 20% the tich bi hop gan hon che theo tia lidar (cam09 sau bui cay),co
+2,L3,s01f11,28681,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,"R-AIDZ99-01: cam05/cam06 xe sau bui cay dai phan cach, che >=40% than duoi (zmin=-1.16 vs mat duong -1.77); occluded 0->1",khong
+2,L3,s01f11,28682,Car,nmduc2504,ptt07042005,2,E3,chinh,co,PL,"R-AIDZ99-06: chieu dai l=3.17 m < 3.23 m (R_SIZE), cam09 cat cut duoi xe sau bui cay; keo duoi ve -y thanh l=4.00 m",co
+2,L3,s01f11,28682,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,"R-AIDZ99-01: cam05/cam09 xe sau bui cay dai phan cach, che >=40% than duoi; occluded 0->1",khong
+2,L3,s01f11,28684,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 35% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s01f11,28685,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 74% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s01f11,28686,Car,nmduc2504,ptt07042005,2,E8,nhe,co,T,"R-AIDZ99-01: T sua hop nhung giu occluded=0; cam05/cam09 sau bui cay (24 diem, zmin=-1.26 vs mat duong -1.75); occluded 0->1",khong
+2,L3,s01f54,28691,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 21% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s01f54,28692,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 40% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s01f54,28693,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 68% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s01f54,28696,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 93% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s01f54,28697,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 56% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s01f54,28698,Car,nmduc2504,ptt07042005,2,E1,nang,co,PL,"R-AIDZ99-03: nguoc dau 180 do: cam03 moi xe lan x=0..9 phia truoc di -y, hop dang yaw=89.0 (+y); lat sang 269.0 do",co
+2,L3,s01f54,28698,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 94% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s01f54,28699,Car,nmduc2504,ptt07042005,2,E3,chinh,co,T,"R-AIDZ99-04/R-AIDZ99-06: cam03 van trang 4.8x1.9x2.24 m, T ve 3.9x1.7x1.62 lo lung day -1.06; dat 4.8x1.9x2.24, day -1.68",khong
+2,L3,s01f54,28699,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 45% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s01f54,28700,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day lo lung -1.22 m (cao hon mat duong -1.75 la 0.53 m), dinh +0.24 cao hon zmax=-0.36 la 0.60 m (cam03); dat day -1.75, dinh -0.30",khong
+2,L3,s01f54,28700,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 50% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s01f54,28701,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 84% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s01f54,28702,Pedestrian,nmduc2504,ptt07042005,2,E4,nang,co,T,"R-AIDZ99-01/R-AIDZ99-05: cam03 nguoi di xe may bi bui cay che nua duoi, T gan Pedestrian cao 1.0 m; doi thanh Cyclist 1.8x0.7x1.7, yaw=270 (-y), day -1.70",khong
+2,L3,s01f54,28702,Pedestrian,nmduc2504,ptt07042005,2,E8,nhe,co,T,R-AIDZ99-01: cam03 bui cay che nua duoi (zmin=-1.22 vs via he -1.70); occluded 0->1,khong
+2,L3,s01f54,28703,Pedestrian,nmduc2504,ptt07042005,2,E3,chinh,co,T,"R-AIDZ99-01: nguoi sau bui cay, T thu cao con 1.0 m (day -0.60); ve du 1.68 m, day -1.70, dinh -0.02",khong
+2,L3,s01f54,28703,Pedestrian,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 46% the tich bi hop gan hon che theo tia lidar,khong
+2,L3,s01f54,,Cyclist,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: them hop 29301 (khoi phuc PL 28595): cam07 nguoi dap xe dap xanh tren via he, 304 diem, cach 10.9 m (<=30 m)",khong
+2,L3,s01f54,,Pedestrian,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: them hop 29302: cam07 nguoi dung canh xe dap vang ben trai 29301, 55 diem, cach 14.0 m (<=30 m)",khong
+2,L3,s02f15,28706,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 79% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s02f15,28707,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.44 m (day -1.55 vs mat duong -1.99, cam05/cam09); dat day -1.86, dinh -0.28",co
+2,L3,s02f15,28709,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 28.1% the tich bi hop gan hon che theo tia lidar (cam09),co
+2,L3,s02f15,28711,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.33 m (day -1.61 vs mat duong -1.94, cam05/cam06 cat giua banh xe Mercedes den); dat day -1.91, dinh -0.28",co
+2,L3,s02f15,28714,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.38 m (day -1.50 vs mat duong -1.88, SUV cao); dat day -1.82, dinh 0.19",co
+2,L3,s02f15,28714,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 84% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s02f15,28715,Car,nmduc2504,ptt07042005,2,E1,nang,co,PL,"R-AIDZ99-03: nguoc dau 180 do: lan ego x=-0.5 di -y (28705/28712), hop dang yaw=91.6 (+y); lat sang 271.6 do",khong
+2,L3,s02f15,28715,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 89% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s02f15,,Car,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: khoi phuc hop PL 28609 thanh 29303: 133 diem, cach 19.4 m (<=30 m), cam06 bi 28711 che nen khong duoc xoa",khong
+2,L3,s02f15,,Pedestrian,nmduc2504,ptt07042005,2,E5,chinh,co,T,"R-AIDZ99-02: them hop 29304: cam03 nguoi ao den di bo tren via he phai, 26 diem, cach 37.0 m",khong
+2,L3,s02f15,,Cyclist,nmduc2504,ptt07042005,2,E5,chinh,co,T,"R-AIDZ99-02: them hop 29305: cam03 nguoi ngoi xe tay ga trang tren via he phai sau 29304, 37 diem, cach 43.9 m",khong
+2,L3,s03f05,28718,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.36 m (day -1.61 vs mat duong -1.97, cam03 van do-trang); dat day -1.98, dinh -0.02",co
+2,L3,s03f05,28718,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 22% the tich bi hop gan hon che theo tia lidar,khong
+2,L3,s03f05,28723,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day chim -0.33 m (day -2.01 vs mat duong -1.68, dinh -0.56 vs zmax=-0.81, cam03); dat day -1.86, dinh -0.46",co
+2,L3,s03f05,28723,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 88% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s03f05,28724,Car,nmduc2504,ptt07042005,2,E2,chinh,co,T,"R-AIDZ99-04: day ho +0.42 m (day -1.23 vs mat duong -1.65, cam09 van cao 2.16 m); dat day -1.64, dinh 0.52",co
+2,L3,s03f05,28724,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 30% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s03f05,28725,Car,nmduc2504,ptt07042005,2,E4,chinh,co,T,R-AIDZ99-05: cam03 xe tai nho co thung hang tach cabin -> Truck,khong
+2,L3,s03f05,28725,Car,nmduc2504,ptt07042005,2,E2,chinh,co,T,"R-AIDZ99-04: day ho +0.27 m so voi mat duong -1.97 (cum diem xuong -2.06); dat day -2.08, dinh -0.15 (h=1.93 m)",khong
+2,L3,s03f05,28725,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 49% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s03f05,28726,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.31 m (day -1.55 vs mat duong -1.86, cam03 van do-trang); dat day -1.88, dinh 0.14",co
+2,L3,s03f05,28726,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 44% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s03f05,28727,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 99% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s03f05,28728,Cyclist,nmduc2504,ptt07042005,2,E1,chinh,co,T,"R-AIDZ99-03: cam07/cam08 xe may di theo truc -y (270 do), hop T dat 0.51x0.97 yaw=0 (lech 90 do); dat 1.80x0.80, yaw=270 do",khong
+2,L3,s03f05,28728,Cyclist,nmduc2504,ptt07042005,2,E2,chinh,co,T,"R-AIDZ99-04: day ho +0.52 m (day -1.08 vs mat duong -1.60 / via he -1.43, cam07); dat day -1.45, dinh 0.08",co
+2,L3,s03f05,28728,Cyclist,nmduc2504,ptt07042005,2,E3,chinh,co,T,R-AIDZ99-06: kich thuoc 0.51x0.97x1.20 ngoai khoang Cyclist (R_SIZE); dat 1.80x0.80x1.53 m,co
+2,L3,s03f05,28728,Cyclist,nmduc2504,ptt07042005,2,E8,nhe,co,T,R-AIDZ99-01: cam07/cam08 bui cay via he che ~30% phan banh xe; occluded 0->1,khong
+2,L3,s04f02,28733,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.40 m (day -1.35 vs mat duong -1.75, cam07 MPV cao); dat day -1.73, dinh 0.19",co
+2,L3,s04f02,28734,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 34% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s04f02,28738,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.38 m (day -1.38 vs mat duong -1.76, cam03); dat day -1.75, dinh 0.08",co
+2,L3,s04f02,28740,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: cam08/cam09 xe bi nguoi di bo 29307/29308 va bui cay che >=20%; occluded 0->1,khong
+2,L3,s04f02,28744,Pedestrian,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 65% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s04f02,,Truck,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02/R-AIDZ99-05: them hop 29306: cam07/cam08 xe tai nho thung kin trang do tai tram xang giua 28737 va 28741, 265 diem, cach 28.8 m (<=30 m)",khong
+2,L3,s04f02,,Pedestrian,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: them hop 29307: cam08/cam09 cong nhan doi mu do (ben trai) di bo gan loi ra tram xang, 73 diem, cach 22.2 m (<=30 m)",khong
+2,L3,s04f02,,Pedestrian,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: them hop 29308: cam08/cam09 cong nhan doi mu do (ben phai) di bo gan loi ra tram xang, 57 diem, cach 23.6 m (<=30 m)",khong
+2,L3,s05f42,28753,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.67 m (day -2.57 vs mat duong -3.24, cam05 van xam cao); dat day -3.18, dinh -1.08",co
+2,L3,s05f42,28754,Car,nmduc2504,ptt07042005,2,E1,nang,co,PL,"R-AIDZ99-03: nguoc dau 180 do: duong ngang xa hai xe kep 28751/28753 huong -x (~187 do), hop dang yaw=6.4; lat sang 186.4 do",co
+2,L3,s05f42,28755,Car,nmduc2504,ptt07042005,2,E1,nang,co,PL,"R-AIDZ99-03: nguoc dau 180 do: cam07/s05f44 thay dau xe minivan do huong +x ve giao lo (cung chieu 28756 yaw=11.3), hop yaw=191.5; lat sang 11.5 do",khong
+2,L3,s05f42,28755,Car,nmduc2504,ptt07042005,2,E2,chinh,co,PL,"R-AIDZ99-04: day ho +0.36 m (day -0.56 vs mat duong -0.91, cam07); dat day -0.88, dinh 1.11",co
+2,L3,s05f42,28756,Truck,nmduc2504,ptt07042005,2,E2,chinh,co,T,"R-AIDZ99-04: hop chim -0.69 m duoi mat duong -0.95 va dinh thap hon diem zmax=1.63; dat day -0.87, dinh 1.65",co
+2,L3,s05f42,28757,Car,nmduc2504,ptt07042005,2,E4,chinh,co,T,"R-AIDZ99-05: cam09 xe buyt sau taxi 28747, T ve Car 4.1x1.8x2.0; doi thanh Bus 11.3x2.5x3.1, day -1.69",khong
+2,L3,s05f42,28757,Car,nmduc2504,ptt07042005,2,E2,chinh,co,T,"R-AIDZ99-04: day ho +0.49 m (day -1.21 vs mat duong -1.70); dat day -1.69, dinh 1.41",co
+2,L3,s05f42,28757,Car,nmduc2504,ptt07042005,2,E8,nhe,co,PL,R-AIDZ99-01: occluded 0->1: 28% the tich bi hop gan hon che theo tia lidar,co
+2,L3,s05f42,28759,Car,nmduc2504,ptt07042005,2,E2,chinh,co,T,"R-AIDZ99-04: day ho +0.66 m (day -1.13 vs mat duong -1.79, cam03 van cho hang xanh cao 2.34 m -> Car); dat day -1.72, dinh 0.62",co
+2,L3,s05f42,,Cyclist,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: them hop 29309: cam07 nguoi ao den ngoi xe may dien sau rao chan trang, 247 diem, cach 12.9 m (<=30 m)",khong
+2,L3,s05f42,,Cyclist,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: them hop 29310: cam07/cam08 nguoi ao xanh/hong di xe may qua vach ke duong, 233 diem, cach 20.7 m (<=30 m)",khong
+2,L3,s05f42,,Pedestrian,nmduc2504,ptt07042005,2,E5,nang,co,T,"R-AIDZ99-02: them hop 29311: cam07/cam08 nguoi ao be di bo qua vach ke duong, 55 diem, cach 22.4 m (<=30 m)",khong

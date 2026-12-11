@@ -37,3 +37,15 @@
 | L1 | letuananhcntt05-star | 22 (`D14-DAY24-NHOMAIDZ99-L1-A`), pre-label 108 cuboid |
 | L2 | ptt07042005 | 24 (`D14-DAY24-NHOMAIDZ99-L2-A`), pre-label 99 cuboid |
 | L3 | nmduc2504 | 13 (`D14-DAY24-NHOMAIDZ99-L3-A`), pre-label 94 cuboid |
+
+## Chỉ số cá nhân chốt trước vòng 2
+
+Định nghĩa chung: số lỗi `nguon_loi = T` trên phần việc mình làm tác giả, chia cho số hộp trong snapshot tác giả, tính trên 10 hộp. Nguồn: `audit_log_r1.csv` / `audit_log_r2.csv`.
+
+| Thành viên | Chỉ số | Vòng 1 | Mục tiêu vòng 2 |
+| --- | --- | ---: | ---: |
+| letuananhcntt05-star | Lỗi tác giả L1 / 10 hộp | 9 / 73 hộp = 1,23 | ≤ 0,50 |
+| ptt07042005 | | | |
+| nmduc2504 | | | |
+
+Vòng 1 của letuananhcntt05-star tính theo nhật ký K1 (E3 4, E5 3, E6 1, E8 1). Nếu K2 của L1 ghi thêm lỗi tác giả thì cập nhật số vòng 1 trước khi bắt đầu vòng 2.

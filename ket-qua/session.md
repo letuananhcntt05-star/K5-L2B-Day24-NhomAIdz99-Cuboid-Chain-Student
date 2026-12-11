@@ -45,7 +45,7 @@
 | Thành viên | Chỉ số | Vòng 1 | Mục tiêu vòng 2 |
 | --- | --- | ---: | ---: |
 | letuananhcntt05-star | Lỗi tác giả L1 / 10 hộp | 9 / 73 hộp = 1,23 | ≤ 0,50 |
-| ptt07042005 | | | |
-| nmduc2504 | | | |
+| ptt07042005 | Lỗi tác giả L2 / 10 hộp | 14 / 83 hộp = 1,69 | ≤ 0,50 |
+| nmduc2504 | Lỗi tác giả L3 / 10 hộp | 24 / 86 hộp = 2,79 | ≤ 1,00 (đề xuất Audit lead) |
 
-Vòng 1 của letuananhcntt05-star tính theo nhật ký K1 (E3 4, E5 3, E6 1, E8 1). Nếu K2 của L1 ghi thêm lỗi tác giả thì cập nhật số vòng 1 trước khi bắt đầu vòng 2.
+Vòng 1 của `letuananhcntt05-star` tính theo nhật ký K1 (E3 4, E5 3, E6 1, E8 1); của `ptt07042005` tính theo nhật ký K2 của L2 (E4 2, E5 12); của `nmduc2504` tính đủ K1 + K2 của L3 (E1 1, E2 5, E3 2, E4 3, E5 10, E8 3). Nếu `nmduc2504` bổ sung dòng nhật ký L1 K2 hoặc L2 K1 thì cập nhật lại số vòng 1 trước khi chốt vòng 2.
